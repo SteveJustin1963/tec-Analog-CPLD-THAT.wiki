@@ -235,9 +235,7 @@ It's important to note that this mapping represents a general association betwee
 
 17. Bayesian Networks:
    - Logical Operation: Bayesian networks represent probabilistic relationships between variables using directed acyclic graphs and conditional probability tables.
-   - AI Operation: Bayesian networks are used for probabilistic reasoning, uncertainty modeling, and decision-making. They capture dependencies, infer
-
- probabilities, and update beliefs based on evidence.
+   - AI Operation: Bayesian networks are used for probabilistic reasoning, uncertainty modeling, and decision-making. They capture dependencies, infer probabilities, and update beliefs based on evidence.
 
 18. Genetic Algorithms:
    - Logical Operation: Genetic algorithms use the principles of natural selection and evolution to iteratively search for optimal solutions in a population of candidate solutions.
