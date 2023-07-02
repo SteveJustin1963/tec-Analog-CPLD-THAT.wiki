@@ -32,12 +32,7 @@ With the Lattice Diamond software, you can create your CPLD design, simulate its
 
 You can download the Lattice Diamond software from the Lattice Semiconductor website. It's recommended to refer to the official documentation and resources provided by Lattice Semiconductor for detailed instructions on using the software and programming the specific CPLD model you mentioned.
 
-## what about Lattice Propel 2023
-As of my knowledge cutoff in September 2021, Lattice Propel 2023 was not released yet, and I don't have any information regarding its features or capabilities. Therefore, I am unable to provide specific details about Lattice Propel 2023.
-
-Lattice Semiconductor periodically releases new versions of their software tools to enhance the development experience and support their latest products. It's possible that Lattice Propel 2023 may be a future release that offers updated features and improvements over previous versions.
-
-To obtain accurate and up-to-date information about Lattice Propel 2023, I recommend visiting the official Lattice Semiconductor website or contacting Lattice Semiconductor directly. They will be able to provide you with the most recent information about their software tools and any upcoming releases.
+ 
 
 ## what about Lattice Propel 2023
 
