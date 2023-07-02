@@ -330,7 +330,7 @@ Yes, besides logical operations, there are other types of mappings and concepts 
 
 These are just a few examples of mappings and concepts that contribute to the generation of intelligence in AI systems. AI research and development continue to explore and combine various techniques and approaches to enhance the capabilities and understanding of intelligent systems.
 
-## with all these mappings, can one be setup to manage another and if so setup a tree strucure so each looks after the next and organise them into a heierarchy so form complexe to simple or whatever fits
+## with all these mappings, can one be setup to manage another and if so setup a tree structure so each looks after the next and organise them into a hierarchy so form complex to simple or whatever fits
 
 Yes, it is possible to set up a hierarchical structure where different AI techniques or mappings manage and complement each other. Such a hierarchical arrangement can allow for the integration and coordination of various AI components, with each level addressing specific tasks or providing support to the next level.
 
@@ -363,4 +363,5 @@ Here's an example of a hierarchical structure that demonstrates how different AI
 By organizing AI techniques in a hierarchical structure, you can create a system where higher-level components utilize and coordinate the outputs or results of lower-level components. This allows for the integration of diverse AI capabilities and the handling of complex tasks by leveraging the strengths of different techniques at each level.
 
 It's important to note that the specific hierarchy and arrangement of AI techniques may vary depending on the application, context, and problem domain. The suggested hierarchy is just one possible example, and the actual structure will depend on the specific requirements and objectives of the AI system.
+
 
